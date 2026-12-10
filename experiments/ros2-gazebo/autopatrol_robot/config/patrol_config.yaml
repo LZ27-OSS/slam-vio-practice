@@ -1,0 +1,23 @@
+patrol_node:
+  ros__parameters:
+    use_sim_time: true
+
+    # 每三个数为一组：地图坐标 x、y、朝向 yaw（弧度）
+    target_points:
+      # 第1个巡检点
+      - 0.03
+      - 0.60
+      - 1.274
+
+      # 第2个巡检点
+      - 0.472489
+      - 1.796862
+      - 0.289
+
+      # 第3个巡检点
+      - 2.263192
+      - 1.476354
+      - -1.146
+
+    image_topic: "/camera_sensor/image_raw"
+    image_save_dir: "~/patrol_images"
